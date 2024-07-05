@@ -44,9 +44,13 @@ The gut microbiome influences general health, including metabolism and insulin s
 Symptoms of diabetes can occur suddenly. The symptoms can be mild and may take years to be noticed. Some common symptoms are:
 
 Feeling thirsty
+
 Urge to urinate more often
+
 Blurry vision
+
 Feeling tired
+
 Weight loss
 
 ## Complications and Risks Associated with Diabetes
