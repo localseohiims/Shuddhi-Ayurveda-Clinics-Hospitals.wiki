@@ -44,9 +44,13 @@ As CKD progresses, it can lead to various symptoms that gradually affect quality
 Managing CKD involves several lifestyle adjustments to mitigate symptoms and slow disease progression.
 
 **Dietary Adjustments**: Reduce salt, processed foods, and protein intake to decrease kidney strain.
+
 **Exercise**: Regular physical activity to improve overall health.
+
 **Smoking Cessation**: Smoking can worsen kidney damage.
+
 **Limiting Alcohol**: Alcohol can affect the kidneys and exacerbate CKD symptoms.
+
 **Regular Check-ups**: Monitoring health to manage symptoms promptly.
 
 ## Types of Chronic Kidney Disease
@@ -72,7 +76,9 @@ Treatment focuses on slowing the progression of kidney damage through medication
 Exploring non-dialysis treatments involves considering alternatives that can manage the condition without mechanical filtration.
 
 **Controlled Blood Pressure**: Maintaining optimal blood pressure can significantly slow CKD progression.
+
 **Proper Fluid Intake**: Balancing fluid intake to avoid overload without causing dehydration.
+
 **Diet Management**: Adjusting dietary intake to reduce kidney workload.
 
 ## Why Consider CKD Alternative Treatments
